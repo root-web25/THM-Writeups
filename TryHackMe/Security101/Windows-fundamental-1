@@ -1,0 +1,84 @@
+Windows Fundamental 1 - Write-up
+Platform : TryHackMe
+Catagory : Windows Funamental 1
+Defficulty : Easy
+Type: Educational Walkthrough
+
+📌 Room Overview
+-> In this room we will start our journey learning about the coumputer desktop, file system (NTFS), UAC, Control Panel and Task Manager
+
+🚀 Task Breakdown & Answers
+Task 1 : Windows Edition
+-> Task 1 is interducing the windows edition and how it upgraded from windows XR to what we are using this day windows 10 or 11
+question: What encryption can you enable on Pro that you can not enable in Home?
+Answer: BitLocker
+
+Task 2 : The Desktop (GUI)
+-> The task is tolk about the 6 types of graphical user interface or in short GUI
+1. Desktop -> you can right clicking at the center of the desktop and see the contex menu
+2. Strat Menu -> press to the windows logo in the keyborad to the feature
+3. Sreach box (Cortana)
+4. Taskbar -> you can right-click on Taskbar to bring up a context menu that will allow you to make changes.
+5. Toolbar 
+6. Notification Area
+question 1: Which selection will hide/disable the Search box?
+Answer: Hidden
+question 2 : Which selection will hide/disable the Task View button?
+answer: Show Task View button
+question 3 : Besides Clock and Network, what other icon is visible in the Notification Area?
+answer: Action Center
+
+Task 3 : Introducion To Windows
+-> this task maked to run the VM by using the DRP 
+question: Read above and start the lab machine?
+answer: no answer needed. 
+
+Task 4 : The File System
+-> the file system is used in modern with New Technology File System(NTFS)
+-> before the NTFS Was FAT16/FAT32(File Allcation Table) and HPFS(High Performance File system)
+->By clicking right-click on the file and go to the security you can see and modify the permissions
+-> Alternate Data Streaming(ASD) is a file attrbuite for windows NTFS
+question: What is the meaning of NTFS?
+answer: NEW TECHNOLOGY FILE SYSTEM
+
+Task 5 : The window/System32 Folder
+-> the Windows tradditional known as a folder which contian a Operting System File
+-> which in shortest can sreach it by %windir$
+-> one of the most file is system32 which contain important file for the critcal OS
+question : What is the system variable for the Windows folder?
+answer: %windir%
+
+Task 6 : User Account,Profile,Permissions
+->the user account typical is divided into two Administrator and Standard user
+the Adiminstrator can makek a change in the system , and the standard user can make a change in the file
+=>by clicking to the windows logo and sreach to other user , so now you can add or remove a user but to do this you must be a administrator.
+=> the another way to run a lusrmgr.msc.
+question: What is the name of the other user account?
+answer: tryhackmebilly
+question: What groups is this user a member of?
+answer: Remote Desktop Users,Users.
+question: What built-in account is for guest access to the computer?
+answer: Guest
+question: What is the account description?
+answer: window$Fun1!
+
+Task 7 : User Account Control
+->  To protect the local user with such privileges, Microsoft introduced User Account Control (UAC). 
+-> This concept was first introduced with the short-lived Windows Vista Account Control
+question: what is UAC?
+answer: User Account Control.
+
+Task 8 : Setting and the Control panel
+=> in the windows OS the primary location to make changes is Setting and Control Panel
+question:In the Control Panel, change the view to Small icons. What is the last setting in the Control Panel view?
+answer: Windows Defender Firewall.
+
+Task 9 : Task Manager
+=> the task manager provides the running appliction and proccess in a system.
+=> the shortcut way to open task manager from the keybord is CTRL+SHIFT+ESC
+question: What is the keyboard shortcut to open Task Manager?
+answer: ctrl+shift+esc
+Task 10 : conclusion
+=> actually in this room i learned what is the desktop ,how we interact with it ,file system and types of file system, the user and task manager and more....
+
+
