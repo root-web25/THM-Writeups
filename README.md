@@ -8,7 +8,7 @@ Welcome to my personal cybersecurity write-ups repository! Here, I document my l
 
 | Platform | Total Completed |
 | :--- | :---: |
-| **TryHackMe** | 1 Room |
+| **TryHackMe** | 41 Room |
 | **Hack The Box** | 0 Machines |
 
 ---
